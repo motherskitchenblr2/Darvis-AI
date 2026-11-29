@@ -1,4 +1,4 @@
-package com.jarvis.ai.api
+package com.darvis.ai.api
 
 enum class ApiProvider {
     OPENAI_COMPATIBLE,
@@ -15,7 +15,7 @@ data class ApiProfile(
     val baseUrl: String,
     val apiKey: String = "",
     val modelId: String,
-    val systemPrompt: String = "You are JARVIS, an ultra-intelligent, concise on-device AI assistant. Respond crisply without fluff.",
+    val systemPrompt: String = "You are DARVIS, an ultra-intelligent, concise on-device AI assistant. Respond crisply without fluff.",
     val temperature: Float = 0.7f,
     val maxTokens: Int = 1024,
     val isStreamingEnabled: Boolean = true,

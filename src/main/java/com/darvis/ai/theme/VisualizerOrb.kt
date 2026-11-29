@@ -1,4 +1,4 @@
-package com.jarvis.ai.theme
+package com.darvis.ai.theme
 
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.LinearEasing
@@ -29,7 +29,7 @@ import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.sin
 
-enum class JarvisState {
+enum class DarvisState {
     IDLE,
     LISTENING,
     THINKING,
@@ -46,21 +46,21 @@ fun VisualizerOrb(
     modifier: Modifier = Modifier,
     size: Dp = 220.dp,
     amplitude: Float = 0.0f, // 0.0f to 1.0f from mic or TTS
-    state: JarvisState = JarvisState.IDLE
+    state: DarvisState = DarvisState.IDLE
 ) {
     // State-driven color shifting
     val targetPrimaryColor = when (state) {
-        JarvisState.IDLE -> CyberCyanPrimary
-        JarvisState.LISTENING -> StatusListening
-        JarvisState.THINKING -> StatusThinking
-        JarvisState.SPEAKING -> CyberCyanPrimary
+        DarvisState.IDLE -> CyberCyanPrimary
+        DarvisState.LISTENING -> StatusListening
+        DarvisState.THINKING -> StatusThinking
+        DarvisState.SPEAKING -> CyberCyanPrimary
     }
 
     val targetSecondaryColor = when (state) {
-        JarvisState.IDLE -> CyberCobaltSecondary
-        JarvisState.LISTENING -> Color(0xFF00B0FF)
-        JarvisState.THINKING -> CyberVioletAccent
-        JarvisState.SPEAKING -> CyberVioletAccent
+        DarvisState.IDLE -> CyberCobaltSecondary
+        DarvisState.LISTENING -> Color(0xFF00B0FF)
+        DarvisState.THINKING -> CyberVioletAccent
+        DarvisState.SPEAKING -> CyberVioletAccent
     }
 
     val primaryColor by animateColorAsState(
@@ -89,7 +89,7 @@ fun VisualizerOrb(
         initialValue = 0f,
         targetValue = 360f,
         animationSpec = infiniteRepeatable(
-            animation = tween(durationMillis = if (state == JarvisState.THINKING) 3000 else 10000, easing = LinearEasing),
+            animation = tween(durationMillis = if (state == DarvisState.THINKING) 3000 else 10000, easing = LinearEasing),
             repeatMode = RepeatMode.Restart
         ),
         label = "OrbRotation"

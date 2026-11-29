@@ -1,11 +1,11 @@
-package com.jarvis.ai.auditor
+package com.darvis.ai.auditor
 
 import android.app.ActivityManager
 import android.content.Context
 import android.os.Build
 import android.os.Environment
 import android.os.StatFs
-import com.jarvis.ai.ollama_hf.HuggingFaceModelCard
+import com.darvis.ai.ollama_hf.HuggingFaceModelCard
 
 enum class AuditSuitability {
     OPTIMAL_FIT,      // Smooth 20-30 tokens/sec, low memory pressure

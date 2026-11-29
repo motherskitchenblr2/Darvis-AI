@@ -1,4 +1,4 @@
-package com.jarvis.ai.ollama_hf
+package com.darvis.ai.ollama_hf
 
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext

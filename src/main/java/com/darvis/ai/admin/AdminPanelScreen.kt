@@ -1,4 +1,4 @@
-package com.jarvis.ai.admin
+package com.darvis.ai.admin
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.background
@@ -19,16 +19,16 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.jarvis.ai.api.ApiProfile
-import com.jarvis.ai.auditor.AuditSuitability
-import com.jarvis.ai.auditor.HardwareAuditReport
-import com.jarvis.ai.auditor.ModelAuditVerdict
-import com.jarvis.ai.ollama_hf.HuggingFaceModelCard
-import com.jarvis.ai.ollama_hf.OllamaHealth
-import com.jarvis.ai.ollama_hf.OllamaModel
-import com.jarvis.ai.theme.*
-import com.jarvis.ai.voice.AccentCatalog
-import com.jarvis.ai.voice.VoiceModelPreset
+import com.darvis.ai.api.ApiProfile
+import com.darvis.ai.auditor.AuditSuitability
+import com.darvis.ai.auditor.HardwareAuditReport
+import com.darvis.ai.auditor.ModelAuditVerdict
+import com.darvis.ai.ollama_hf.HuggingFaceModelCard
+import com.darvis.ai.ollama_hf.OllamaHealth
+import com.darvis.ai.ollama_hf.OllamaModel
+import com.darvis.ai.theme.*
+import com.darvis.ai.voice.AccentCatalog
+import com.darvis.ai.voice.VoiceModelPreset
 
 enum class AdminTab(val title: String) {
     ACCENTS("Accents & Speech"),
@@ -69,7 +69,7 @@ fun AdminPanelScreen(
                 title = {
                     Column {
                         Text(
-                            text = "JARVIS CORE ADMIN",
+                            text = "DARVIS CORE ADMIN",
                             color = CyberCyanPrimary,
                             fontWeight = FontWeight.Bold,
                             fontFamily = FontFamily.Monospace,

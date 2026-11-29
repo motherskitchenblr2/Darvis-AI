@@ -1,4 +1,4 @@
-package com.jarvis.ai.api
+package com.darvis.ai.api
 
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers

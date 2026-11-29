@@ -1,10 +1,6 @@
 # ==============================================================================
-# JARVIS / Darvis-AI .gitignore
+# Darvis-AI .gitignore
 # ==============================================================================
-
-# Executable / Package archives exceeding GitHub 100MB hard limit
-*.apk
-JARVIS 1.0.6_7.apk
 
 # Build artifacts & Android / Gradle caches
 .gradle/

@@ -1,4 +1,4 @@
-package com.jarvis.ai.theme
+package com.darvis.ai.theme
 
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background

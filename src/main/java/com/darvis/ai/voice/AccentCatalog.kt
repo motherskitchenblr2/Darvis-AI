@@ -1,4 +1,4 @@
-package com.jarvis.ai.voice
+package com.darvis.ai.voice
 
 /**
  * Open-Source Exact Accent & Regional Dialect Registry.

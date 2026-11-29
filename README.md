@@ -2,6 +2,10 @@
 
 Next-generation Android voice assistant built with Jetpack Compose, on-device neural speech synthesis, multi-modal streaming API integration, and hardware profiling.
 
+## Releases
+
+- **v1.0 Release**: `release/Darvis-v1.0.apk` (tracked via Git LFS).
+
 ## Architecture
 
 - **UI & Visualization**: Jetpack Compose Canvas audio visualizer responding dynamically to microphone RMS levels.
@@ -19,4 +23,4 @@ Next-generation Android voice assistant built with Jetpack Compose, on-device ne
 
 ## License
 
-MIT License.
+Apache License 2.0. See `LICENSE` for details.
