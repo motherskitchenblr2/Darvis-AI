@@ -1,0 +1,29 @@
+# ==============================================================================
+# JARVIS / Darvis-AI .gitignore
+# ==============================================================================
+
+# Executable / Package archives exceeding GitHub 100MB hard limit
+*.apk
+JARVIS 1.0.6_7.apk
+
+# Build artifacts & Android / Gradle caches
+.gradle/
+build/
+*/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.hprof
+
+# IDE & Editor caches
+.idea/
+*.iml
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Temporary & intermediate files
+*.tmp
+*.log
